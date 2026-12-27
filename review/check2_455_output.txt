@@ -1,0 +1,2 @@
+X=20000000: computed Q(k) for k<=2601; agree with table 2601, differ 0; table has 15952 rows
+Table consistency (Python): 15952 consecutive k, strictly increasing, every Q(k) prime, max 999889381 <= 10^9; the 5459 values of the 10^8 table (erdos-455-convex-primes-1e8) all agree.
